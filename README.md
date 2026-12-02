@@ -21,6 +21,6 @@ Orientado a roles de **Soporte Técnico Nivel 1, QA Manual Jr. y Seguridad IT**,
 ---
 
 ### 📬 Contacto
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
+* **LinkedIn:**  www.linkedin.com/in/jesus-gregorio-trujillo-camacho
 * **Email:** trujillocamachog@gmail.com
 * **Ubicación:** Rosario, Santa Fe, Argentina
