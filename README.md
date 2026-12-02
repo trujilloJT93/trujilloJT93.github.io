@@ -24,4 +24,3 @@ Orientado a roles de **Soporte Técnico Nivel 1, QA Manual Jr. y Seguridad IT**,
 * **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/)
 * **Email:** trujillocamachog@gmail.com
 * **Ubicación:** Rosario, Santa Fe, Argentina
-*
