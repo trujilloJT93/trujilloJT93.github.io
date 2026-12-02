@@ -1,7 +1,7 @@
 # 💻 Jesús Gregorio Trujillo Camacho — Portfolio IT & Ciberseguridad
 
-🌐 **Web en vivo:** [https://github.io](https://github.io)  
-📄 **Currículum Vitae:** [Descargar CV (PDF)](https://github.io/CV_Jesus_Trujillo.pdf)
+🌐 **Web en vivo:** https://trujillojt93.github.io/
+📄 **Currículum Vitae:** [Descargar CV (PDF)](https://trujillojt93.github.io)/CV_Jesus_Trujillo.pdf)
 
 ---
 
